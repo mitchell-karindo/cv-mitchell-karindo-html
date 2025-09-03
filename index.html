@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mitchell Karindo - CV</title>
+    <style>
+        /* CSS Styles */
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --accent-color: #e74c3c;
+            --light-color: #ecf0f1;
+            --dark-color: #34495e;
+            --text-color: #333;
+            --background-color: #f9f9f9;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--background-color);
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .container {
+            background-color: white;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            padding: 30px;
+            margin-bottom: 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 25px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid var(--light-color);
+        }
+        
+        h1 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+            font-size: 2.2em;
+        }
+        
+        h2 {
+            color: var(--secondary-color);
+            margin: 20px 0 10px 0;
+            padding-bottom: 5px;
+            border-bottom: 1px solid var(--light-color);
+        }
+        
+        h3 {
+            color: var(--dark-color);
+            margin: 15px 0 5px 0;
+        }
+        
+        .contact-info {
+            margin-bottom: 15px;
+            line-height: 1.8;
+        }
+        
+        .section {
+            margin-bottom: 25px;
+        }
+        
+        .experience-item, .education-item {
+            margin-bottom: 20px;
+        }
+        
+        .date-location {
+            color: var(--dark-color);
+            font-style: italic;
+            margin-bottom: 8px;
+        }
+        
+        ul {
+            list-style-type: square;
+            padding-left: 20px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        
+        .skill-tag {
+            background-color: var(--light-color);
+            color: var(--primary-color);
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.9em;
+        }
+        
+        .highlight {
+            color: var(--accent-color);
+            font-weight: 600;
+        }
+        
+        .two-column {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        
+        .column {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .projects-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        
+        .project-item {
+            background-color: var(--light-color);
+            padding: 15px;
+            border-radius: 5px;
+        }
+        
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+            
+            .container {
+                padding: 20px;
+            }
+            
+            .two-column {
+                flex-direction: column;
+            }
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: var(--dark-color);
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Mitchell Karindo</h1>
+            <div class="contact-info">
+                <p>08 218 451 710 | mkarindo@gmail.com | Bandung, ID</p>
+            </div>
+        </header>
+        
+        <section class="section">
+            <h2>Summary</h2>
+            <p>Economics graduate with 3+ years of experience in <span class="highlight">tax administration</span> currently expanding expertise in <span class="highlight">data analyst</span>, <span class="highlight">data Science</span>, <span class="highlight">machine learning</span>, and AI. Proven ability to improve operational efficiency by up to 25% through data driven solutions. Passionate about leveraging technology to solve business problems.</p>
+        </section>
+        
+        <section class="section">
+            <h2>Experience</h2>
+            
+            <div class="experience-item">
+                <h3>Hoka Finance</h3>
+                <p class="date-location">Tax Accountant, Bandung, ID | 03/2022 - Present</p>
+                <ul>
+                    <li>Prepared and analyzed tax reports in compliance with Indonesian tax laws, reducing payment delays by 25%</li>
+                    <li>Collaborated with consultants to optimize tax strategies and data accuracy.</li>
+                    <li>Automated manual data processes to improve reporting efficiency</li>
+                </ul>
+            </div>
+            
+            <div class="experience-item">
+                <h3>PT. Multipoly Bandung</h3>
+                <p class="date-location">Accounting Assistant II, Bandung, ID | 03/2020 - 11/2020</p>
+                <ul>
+                    <li>Assisted in financial data auditing, improving reporting efficiency by 20%</li>
+                    <li>Ensured compliance with company SOPs for accounting data.</li>
+                    <li>Acted as a liaison between accountants and consultants to streamline communication.</li>
+                </ul>
+            </div>
+            
+            <div class="experience-item">
+                <h3>PT. Kurnia MultiKreasindo</h3>
+                <p class="date-location">Administrator, Bandung, ID | 03/2019 - 11/2019</p>
+                <ul>
+                    <li>Optimized warehouse layout, increasing picking efficiency by 25% and reducing employee fatigue by 10%.</li>
+                    <li>Analyzed and reported operational data to directors and consultants.</li>
+                </ul>
+            </div>
+        </section>
+        
+        <div class="two-column">
+            <section class="section column">
+                <h2>Skills</h2>
+                <div class="skills">
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">Excel</span>
+                    <span class="skill-tag">Data Visualization</span>
+                    <span class="skill-tag">Supervised Learning</span>
+                    <span class="skill-tag">Predictive Modeling</span>
+                    <span class="skill-tag">Machine Learning</span>
+                </div>
+            </section>
+            
+            <section class="section column">
+                <h2>Languages</h2>
+                <ul>
+                    <li>English</li>
+                    <li>Indonesia</li>
+                </ul>
+            </section>
+        </div>
+        
+        <div class="two-column">
+            <section class="section column">
+                <h2>Education</h2>
+                <div class="education-item">
+                    <h3>Economics</h3>
+                    <p class="date-location">Universitas Sanoga Buana YPKP, Bandung, ID | 11/2018</p>
+                </div>
+            </section>
+            
+            <section class="section column">
+                <h2>Certificates</h2>
+                <p>Data Science & AI Bootcamp, Intelligo</p>
+            </section>
+        </div>
+        
+        <section class="section">
+            <h2>Projects</h2>
+            <div class="projects-list">
+                <div class="project-item">
+                    <h3>Mini Library with Python</h3>
+                </div>
+                <div class="project-item">
+                    <h3>EDA LAZADA (Sales Predictive Handphone)</h3>
+                </div>
+                <div class="project-item">
+                    <h3>Project Drowsiness For Drivers using YOLO</h3>
+                </div>
+                <div class="project-item">
+                    <h3>Simple data Collector using python</h3>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <p>CV Mitchell Karindo - Last updated: 2025</p>
+    </footer>
+</body>
+</html>
